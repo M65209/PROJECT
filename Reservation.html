@@ -1,0 +1,149 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Lelebotte - Reservations</title>
+    <link rel="stylesheet" href="Reservation.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">Restaurant Lelebotte</div>
+        <nav>
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#menu">MENU</a></li>
+                <li><a href="#reservations" class="active">RESERVATIONS</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+        <button class="cta-book">BOOK A TABLE</button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Reservation Hero Section -->
+        <section class="reservation-hero">
+            <span class="subtitle">EXPERIENCE EXCELLENCE</span>
+            <h1>Secure Your Table</h1>
+            <p>We invite you to join us for an evening of culinary artistry. Please provide your details below and we'll prepare a space for your arrival.</p>
+        </section>
+
+        <!-- Booking Interface Wrapper -->
+        <div class="booking-container">
+            
+            <!-- Left Promo Card -->
+            <aside class="promo-card">
+                <img src="restaurant-interior.jpg" alt="Restaurant Interior">
+                <div class="promo-text">
+                    <h2>Our Promise</h2>
+                    <p>Every reservation is a commitment to hospitality. We ensure your dining experience is curated from the moment you step through our doors.</p>
+                </div>
+            </aside>
+
+            <!-- Right Booking Form -->
+            <section class="form-container">
+                <form action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">DATE</label>
+                            <input type="date" id="date" name="date" placeholder="mm/dd/yyyy">
+                        </div>
+                        <div class="form-group">
+                            <label for="time">TIME</label>
+                            <input type="time" id="time" name="time">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">NUMBER OF GUESTS</label>
+                        <select id="guests" name="guests">
+                            <option value="">Select party size</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullname">FULL NAME</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">EMAIL ADDRESS</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">CONFIRM RESERVATION REQUEST</button>
+                    <p class="terms-text">By booking, you agree to our terms of service and privacy policy.</p>
+                </form>
+            </section>
+        </div>
+
+        <!-- Info / Features Section -->
+        <section class="info-highlights">
+            <div class="info-card">
+                <div class="icon">Fork & Knife Icon</div>
+                <h3>Dietary Needs<h3>
+                    <!-- Info / Features Section -->
+        <section class="info-highlights">
+            <div class="info-card">
+                <div class="icon">Fork & Knife Icon</div>
+                <h3>Dietary Needs</h3>
+                <p>Mention any allergies or restrictions in your guest notes during arrival. Our chefs are highly accommodating.</p>
+            </div>
+            
+            <div class="info-card">
+                <div class="icon">Terrace/Group Icon</div>
+                <h3>Group Bookings</h3>
+                <p>For parties larger than 6, please call us directly to discuss our private dining terrace options.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">Clock Icon</div>
+                <h3>Cancellation</h3>
+                <p>We kindly ask for 24-hour notice for cancellations to ensure other guests may enjoy the Lelebotte experience.</p>
+            </div>
+        </section>
+    </main>
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-column brand-info">
+            <h3>Restaurant Lelebotte</h3>
+            <p>Crafting unforgettable moments through the fusion of traditional techniques and modern culinary expression. Join us on our journey of taste.</p>
+            <p class="copyright">&copy; 2024 Restaurant Lelebotte. Crafted for culinary excellence.</p>
+        </div>
+        <div class="footer-column connect-links">
+            <h3>CONNECT</h3>
+            <ul>
+                <li><a href="#instagram">Instagram</a></li>
+                <li><a href="#facebook">Facebook</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+        </div>
+        <div class="footer-column legal-links">
+            <h3>LEGAL</h3>
+            <ul>
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#terms">Terms of Service</a></li>
+                <li><a href="#careers">Careers</a></li>
+            </ul>
+        </div>
+        <div class="footer-column location-info">
+            <h3>LOCATION</h3>
+            <address>
+                123 Culinary Lane,<br>
+                Gourmet District, NY 10001
+            </address>
+            <p class="phone">+1 (212) 555-0199</p>
+        </div>
+    </footer>
+</body>
+</html>
